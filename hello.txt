@@ -1,1 +1,2 @@
 はじめてのGit
+Visual Studioから編集してみた
